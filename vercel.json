@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "buildCommand": "echo skip",
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/", "destination": "/portfolio.html" }
+  ]
+}
